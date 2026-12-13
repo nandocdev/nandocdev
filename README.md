@@ -1,97 +1,127 @@
 <div align="center">
-  <img src="https://github.com/nandocdev/nandocdev/blob/main/assets/banner-github.png" width="800"/>
+  <img src="https://github.com/nandocdev/nandocdev/blob/main/assets/banner-github.png" width="800" alt="NandocDev — software para operaciones y negocios"/>
 </div>
 
-# Fernando Castillo
+# Software para que tu negocio opere mejor
 
-**Software Engineer focused on business systems, SaaS and automation.**
+Ayudo a pequeñas empresas y negocios de servicios en **Latinoamérica** a reducir trabajo manual, ordenar sus operaciones y conectar las herramientas que ya utilizan.
 
-I build software for real operational problems — from internal systems and process automation to multi-tenant SaaS products.
+Diseño e implemento **automatizaciones, sistemas internos e integraciones** con alcance claro. También desarrollo productos SaaS para problemas operativos recurrentes.
 
-My approach is simple:
+**No vendo tecnología por tecnología. Primero identificamos el cuello de botella; después construimos la solución más simple que lo resuelva.**
 
-> **Solve the problem first. Add complexity only when it is justified.**
+<div align="center">
 
----
+[**Solicitar una evaluación inicial →**](mailto:nandocdev@gmail.com?subject=Quiero%20mejorar%20un%20proceso%20de%20mi%20negocio&body=Hola%2C%20quiero%20evaluar%20una%20mejora%20operativa.%0A%0ANegocio%3A%0APa%C3%ADs%3A%0A%C2%BFC%C3%B3mo%20gestionamos%20hoy%20este%20proceso%3F%0A%C2%BFQu%C3%A9%20problema%20queremos%20resolver%3F%0AHerramientas%20que%20usamos%3A%0A)
 
-## What I build
+[LinkedIn](https://linkedin.com/in/fernando-castillo-vald%C3%A9s-38458aa1) · [GitHub](https://github.com/nandocdev)
 
-- **Business software** — systems that replace spreadsheets, manual workflows and fragmented processes.
-- **SaaS platforms** — multi-tenant applications designed to evolve without unnecessary infrastructure complexity.
-- **Automation** — integrations and workflows that eliminate repetitive operational work.
-- **AI tooling** — practical tools that use AI where it provides measurable value.
+</div>
 
 ---
 
-## Selected work
+## ¿Qué puedo resolver?
 
-### WFM Scheduler
+Trabajo con negocios que dependen de procesos manuales, hojas de cálculo, mensajes y herramientas que no están conectadas.
 
-Operational scheduling software focused on workforce planning and management workflows.
+| Necesidad | Qué puedo implementar |
+|---|---|
+| Tareas repetitivas | Automatizaciones e integraciones entre herramientas |
+| Operaciones desordenadas | Sistemas internos, paneles administrativos y flujos de trabajo |
+| Reservas y seguimiento | Flujos de citas, clientes, confirmaciones y recordatorios |
+| Información dispersa | APIs e integración de datos entre sistemas |
+| Procesos que crecieron demasiado | Modernización gradual de aplicaciones existentes |
 
-**Focus:** Laravel · Livewire · Redis · PostgreSQL · testing · CI/CD
+### Servicios
 
-→ [Repository](https://github.com/nandocdev/wfm-scheduler)
+**1. Automatización de procesos**
 
-### Agent ESC
+Identifico una tarea repetitiva y automatizo el flujo con las herramientas adecuadas. Ejemplos: captura de solicitudes, notificaciones, sincronización de datos y seguimiento.
 
-Developer tooling for building structured AI-assisted workflows, agents and automation.
+**2. Sistemas internos para empresas**
 
-**Focus:** AI agents · automation · developer tooling · integrations
+Desarrollo aplicaciones web para administrar operaciones, usuarios, información y tareas que hoy se controlan manualmente.
 
-→ [Repository](https://github.com/nandocdev/agent-esc)
+**3. Integraciones y mejora de sistemas existentes**
 
-### NandocDev
+Conecto APIs, bases de datos y aplicaciones; corrijo cuellos de botella y mejoro procesos sin proponer una reescritura completa cuando no hace falta.
 
-My public engineering workspace: experiments, products, architecture work and tools used to explore practical software solutions.
+**4. Reservas y gestión de citas**
 
-→ [Repositories](https://github.com/nandocdev?tab=repositories)
+Evalúo e implemento flujos para negocios que gestionan servicios, disponibilidad, personal y clientes.
 
----
-
-## Engineering principles
-
-- **Modular monoliths before microservices.**
-- **Optimize after measuring, not before.**
-- **Prefer boring technology that works.**
-- **Keep abstractions proportional to the problem.**
-- **Design for the developer who has to debug it at 3 a.m.**
-- **Use existing tools when they solve the problem better than custom code.**
-- **Complexity is a cost, not a feature.**
+Cada trabajo comienza con un alcance acordado: problema, entregables, plazo y presupuesto. No acepto proyectos cuyo objetivo o resultado esperado no estén claros.
 
 ---
 
-## Core stack
+## Cómo trabajamos
 
-**Backend**
-
-PHP · Laravel · Node.js · TypeScript · Python · C# / .NET
-
-**Data**
-
-PostgreSQL · MySQL · Redis
-
-**Frontend**
-
-Livewire · React · Vue · Blade · Tailwind CSS
-
-**Infrastructure**
-
-Docker · GitHub Actions · Linux · REST APIs
+1. **Contexto:** me explicas cómo funciona hoy el proceso y dónde se atasca.
+2. **Diagnóstico:** identificamos el problema prioritario y comprobamos si conviene automatizar, integrar o desarrollar.
+3. **Propuesta:** definimos alcance, entregables, plazo y coste antes de empezar.
+4. **Implementación:** construyo una solución pequeña, verificable y mantenible.
+5. **Entrega:** documentamos el uso y acordamos el soporte necesario.
 
 ---
 
-## Currently
+## Proyectos y trabajo técnico
 
-- Building SaaS products and business software.
-- Improving automated testing and CI/CD workflows.
-- Exploring practical applications of AI-assisted development.
-- Expanding my work with C# and .NET.
+Estos proyectos muestran el tipo de problemas y sistemas con los que trabajo. Son evidencia técnica; no implican que todos sean productos comerciales terminados.
+
+### Reasy — reservas para negocios de servicios
+
+SaaS en desarrollo orientado a negocios que necesitan administrar servicios, disponibilidad, recursos, clientes y reservas.
+
+**Enfoque:** Laravel · Livewire · PostgreSQL · multi-tenancy · pagos.
+
+[Ver Reasy en GitHub](https://github.com/nandocdev/reasy)
+
+### WFM Scheduler — planificación operativa
+
+Software de planificación de personal y gestión de turnos.
+
+**Enfoque:** Laravel · Livewire · Redis · PostgreSQL · testing · CI/CD.
+
+[Ver repositorio](https://github.com/nandocdev/wfm-scheduler)
+
+### laraShift — infraestructura SaaS
+
+Base técnica para aplicaciones SaaS multi-tenant, con separación de contexto y arquitectura modular.
+
+**Enfoque:** Laravel · PostgreSQL · Row-Level Security · Livewire.
+
+[Ver laraShift](https://github.com/nandocdev/laraShift)
+
+### OpenCode Harness — flujo de desarrollo asistido
+
+Herramientas y configuración para estructurar agentes, tareas y controles de calidad en proyectos de software.
+
+[Ver OpenCode Harness](https://github.com/nandocdev/opencode-harness)
 
 ---
 
-## Connect
+## Tecnología
 
-- [LinkedIn](https://linkedin.com/in/fernando-castillo-vald%C3%A9s-38458aa1)
-- [X](https://x.com/nandocdev)
-- Email: **nandocdev@gmail.com**
+Uso la tecnología según el problema y las restricciones del negocio.
+
+- **Backend:** PHP, Laravel, Node.js, TypeScript, Python, C# / .NET.
+- **Datos:** PostgreSQL, MySQL, Redis.
+- **Frontend:** Livewire, React, Vue, Blade, Tailwind CSS.
+- **Infraestructura:** Docker, Linux, GitHub Actions, REST APIs.
+
+Prefiero monolitos modulares antes que microservicios prematuros, herramientas probadas antes que complejidad innecesaria y optimización basada en mediciones.
+
+---
+
+## ¿Tienes un proceso que te está quitando tiempo?
+
+Envíame un correo con una breve descripción. No necesitas tener una especificación técnica: basta con explicar qué haces hoy, qué falla y qué te gustaría mejorar.
+
+<div align="center">
+
+[**Cuéntame qué necesita mejorar tu negocio →**](mailto:nandocdev@gmail.com?subject=Quiero%20mejorar%20un%20proceso%20de%20mi%20negocio&body=Hola%2C%20quiero%20evaluar%20una%20mejora%20operativa.%0A%0ANegocio%3A%0APa%C3%ADs%3A%0A%C2%BFC%C3%B3mo%20gestionamos%20hoy%20este%20proceso%3F%0A%C2%BFQu%C3%A9%20problema%20queremos%20resolver%3F%0AHerramientas%20que%20usamos%3A%0A)
+
+**Fernando Castillo · NandocDev**  
+Software para operaciones, automatización y SaaS en LATAM.
+
+</div>
